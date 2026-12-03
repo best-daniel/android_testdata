@@ -1,0 +1,13 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-fa65f63e50ee3daadeef3309925aaa7e6aa7f049971ae2c668ea00b5e610c691 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class a04 {
+    public final int a;
+    public final f2 b;
+
+    public a04(int i, f2 f2Var) {
+        this.a = i;
+        this.b = f2Var;
+    }
+}

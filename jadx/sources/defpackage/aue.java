@@ -1,0 +1,15 @@
+package defpackage;
+
+/* JADX INFO: compiled from: r8-map-id-fa65f63e50ee3daadeef3309925aaa7e6aa7f049971ae2c668ea00b5e610c691 */
+/* JADX INFO: loaded from: classes.dex */
+public final class aue {
+    public final pte a;
+    public final Integer b;
+    public final gkf c;
+
+    public /* synthetic */ aue(s4e s4eVar) {
+        this.a = (pte) s4eVar.b;
+        this.b = (Integer) s4eVar.c;
+        this.c = (gkf) s4eVar.d;
+    }
+}

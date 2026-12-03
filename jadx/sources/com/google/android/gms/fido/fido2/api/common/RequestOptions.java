@@ -1,0 +1,8 @@
+package com.google.android.gms.fido.fido2.api.common;
+
+import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
+
+/* JADX INFO: compiled from: r8-map-id-fa65f63e50ee3daadeef3309925aaa7e6aa7f049971ae2c668ea00b5e610c691 */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class RequestOptions extends AbstractSafeParcelable {
+}
